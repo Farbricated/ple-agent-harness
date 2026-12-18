@@ -1,0 +1,96 @@
+[
+  {
+    "task_id": "structural_01_beam",
+    "domain": "Structural",
+    "draft_text": "The steel beam supports 50 kN over a span of 4500 mm.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "structural_02_strut",
+    "domain": "Structural",
+    "draft_text": "The primary load is 200 kN and the secondary strut takes 200 N.",
+    "red_team_passed": false,
+    "issues_found": [
+      "CRITICAL: Mixed force units (e.g., kN and N)"
+    ],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 47940
+  },
+  {
+    "task_id": "mechanical_01_hvac",
+    "domain": "Mechanical",
+    "draft_text": "HVAC duct is 600mm wide and runs 12.5m.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "civil_01_foundation",
+    "domain": "Civil",
+    "draft_text": "Foundation pressure is 150 kPa, but the pile cap sees 2 MPa.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "electrical_01_cable",
+    "domain": "Electrical",
+    "draft_text": "Cable tray length is 42.5m with a weight of 15 kg/m.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "structural_03_column",
+    "domain": "Structural",
+    "draft_text": "Column load is 1200 kN, base plate is 500 mm x 500 mm.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "mechanical_02_pipe",
+    "domain": "Mechanical",
+    "draft_text": "Chilled water pipe runs 45m and drops 15 kPa in pressure.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "civil_02_grading",
+    "domain": "Civil",
+    "draft_text": "Site grading drops 2m over a 100m run.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "electrical_02_transformer",
+    "domain": "Electrical",
+    "draft_text": "Transformer weighs 4500 kg and sits on a 2m x 2m pad.",
+    "red_team_passed": true,
+    "issues_found": [],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 0
+  },
+  {
+    "task_id": "structural_04_truss",
+    "domain": "Structural",
+    "draft_text": "Truss node A takes 45 kN, node B takes 12000 N.",
+    "red_team_passed": false,
+    "issues_found": [
+      "CRITICAL: Mixed force units (e.g., kN and N)"
+    ],
+    "tokens_used_for_reasoning": 12500,
+    "tokens_saved_by_early_stop": 60509
+  }
+]
